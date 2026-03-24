@@ -16,7 +16,7 @@ public class AgeValidation {
             System.out.print("Enter age: ");
             int age = sc.nextInt();
 
-            /
+            
             if (age < 0 || age > 100) {
                 throw new InvalidAgeException("Age must be between 0 and 100");
             }
